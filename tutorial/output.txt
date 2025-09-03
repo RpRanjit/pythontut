@@ -1,0 +1,13 @@
+I lave pizzaI lave pizzaI lave pizzaI lave pizzaJohnDoemaggieJohn
+Doe
+maggie
+name
+roll
+stnad
+John
+Doe
+maggie
+name: John
+roll: Doe
+stnad: maggie
+{"name": "John", "roll": "Doe", "stnad": "maggie"}
